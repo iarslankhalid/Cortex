@@ -1,0 +1,84 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 16px 0;
+    background: transparent;
+    transition: background var(--transition-normal);
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--background);
+    opacity: 0.8;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    z-index: -1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--foreground);
+    letter-spacing: -0.02em;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.navLink {
+    font-size: 0.9375rem;
+    color: var(--foreground-secondary);
+    transition: color var(--transition-fast);
+}
+
+.navLink:hover {
+    color: var(--foreground);
+}
+
+.signupButton {
+    padding: 10px 20px;
+    background: var(--foreground);
+    color: var(--background);
+    border-radius: var(--radius-md);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    transition: all var(--transition-fast);
+}
+
+.signupButton:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.themeToggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    color: var(--foreground-secondary);
+    transition: all var(--transition-fast);
+}
+
+.themeToggle:hover {
+    background: var(--surface-hover);
+    color: var(--foreground);
+}

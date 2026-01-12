@@ -1,0 +1,174 @@
+.inputWrapper {
+    padding: 16px 24px 24px;
+    background: var(--background);
+}
+
+.inputContainer {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    transition: border-color var(--transition-fast);
+}
+
+.inputContainer:focus-within {
+    border-color: var(--foreground-secondary);
+}
+
+.inputRow {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    padding: 12px 16px;
+}
+
+.attachButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-md);
+    color: var(--foreground-muted);
+    transition: all var(--transition-fast);
+    flex-shrink: 0;
+}
+
+.attachButton:hover {
+    background: var(--surface-hover);
+    color: var(--foreground-secondary);
+}
+
+.textarea {
+    flex: 1;
+    resize: none;
+    border: none;
+    background: transparent;
+    font-size: 0.9375rem;
+    color: var(--foreground);
+    line-height: 1.5;
+    max-height: 200px;
+    padding: 8px 0;
+}
+
+.textarea::placeholder {
+    color: var(--foreground-muted);
+}
+
+.textarea:disabled {
+    opacity: 0.7;
+}
+
+.sendButton,
+.stopButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+    flex-shrink: 0;
+}
+
+.sendButton {
+    color: var(--foreground-muted);
+    background: transparent;
+}
+
+.sendButton.active {
+    background: var(--foreground);
+    color: var(--background);
+}
+
+.sendButton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.stopButton {
+    background: var(--foreground);
+    color: var(--background);
+}
+
+.stopButton:hover {
+    opacity: 0.9;
+}
+
+.bottomRow {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 16px 12px;
+}
+
+.modelSelector {
+    position: relative;
+}
+
+.modelButton {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 0.8125rem;
+    color: var(--foreground-secondary);
+    transition: all var(--transition-fast);
+}
+
+.modelButton:hover {
+    background: var(--surface-hover);
+    color: var(--foreground);
+}
+
+.modelDropdown {
+    position: absolute;
+    bottom: 100%;
+    right: 0;
+    margin-bottom: 8px;
+    min-width: 220px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    z-index: 10;
+}
+
+.modelOption {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 0.875rem;
+    color: var(--foreground);
+    transition: background var(--transition-fast);
+}
+
+.modelOption:hover {
+    background: var(--surface-hover);
+}
+
+.modelOption.selected {
+    background: var(--accent-light);
+}
+
+.modelName {
+    font-weight: 500;
+}
+
+.modelProvider {
+    font-size: 0.75rem;
+    color: var(--foreground-muted);
+    text-transform: capitalize;
+}
+
+@media (max-width: 768px) {
+    .inputWrapper {
+        padding: 12px 16px 16px;
+    }
+}
